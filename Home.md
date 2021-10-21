@@ -1,1 +1,30 @@
-Welcome to the Winner-s-Record wiki!
+## ➤ About
+
+**드림카 구입을 위한 최적의 저축 시작 시기 제공 서비스**
+
+집 하나 장만하기 힘든 21세기 청년들은 자신이 원하는 집은 이미 저 하늘의 별이 되어 손에 닿지 않는데<br/><br/>
+*' 그렇다면 내가 마음 속에 그리던 드림카는 살 수 있을까? '<br />*<br/>
+혹시 차는 노력해보면 가능하지 않을까 생각해보게 되는 현실<br />
+외면하고 있지만 누구나 자신이 꿈꾸던 드림카들이 있을텐데<br />
+바로 그 드림카를 가지기 위해서 내가 언제부터 노력했어야하는지 현실적으로 알려드립니다!<br />
+###### 어쩌면 중세시대부터 모았어야할 수도 있지만..
+<br/>
+
+[![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png)](#installation)
+
+<br/>
+
+## ➤ Feature
+
+- 제조사별 차량을 검색하고 정보를 확인할 수 있습니다
+
+- 해당 차량을 구매하려면 몇년 전부터 모았어야 했는지 메세지를 통해 알려줍니다
+- 나의 조회 결과를 친구들에게 공유할 수 있습니다
+<br/>
+
+[![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png)](#installation)
+
+<br/>
+
+## ➤ Link
+서비스링크 넣기
