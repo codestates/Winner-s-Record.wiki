@@ -19,7 +19,7 @@
 |:--:|:--:|:--:|
 |main	|main	|프로덕션 스냅샷 / 가장 최신의 배포된 버전 |
 |dev	|dev|	릴리즈 계획에 따라서 Github에서 기본 브랜치로 지정|
-|feature|	feature/세부기능이름  <br/>`e.g.) feature/login`	|dev에 병합|
+|feat|	feat/세부기능이름  <br/>`e.g.) feat/login`	|dev에 병합|
 |fix	|fix/대상이름 <br/>`e.g) fix/login`	|dev에 병합|
 |test	|test/대상이름 <br/>`e.g) test/login`	|dev에 병합|
 
