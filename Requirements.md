@@ -31,13 +31,6 @@
 
 * 채팅 알림 기능 : 새로운 채팅 발생 시 알림 기능
 
-<br/>
-
-[![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png)](#installation)
-
-## ➤ Nightmare
-<br/>
-
 * 위치정보 인증 : 마이페이지에서 동네인증 구현
 
 * 주변유저 검색 : 동네인증 기능 바탕으로 주변 유저 검색 기능
