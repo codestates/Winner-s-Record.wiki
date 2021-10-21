@@ -1,1 +1,1 @@
-[데이터베이스 스키마](https://dbdiagram.io/d/617002f76239e14647798ce1)
+[DB schema](https://dbdiagram.io/d/617002f76239e14647798ce1)
