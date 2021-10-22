@@ -5,7 +5,7 @@
 3. 오탈자 수정은 `FIX: typo` 으로 작성
 
   ```bash
- e.g.) ADD: add feat/login
+ e.g.) Add feat/login - (상세내용 필요시 추가 작성)
  ```
 
 <br/>
