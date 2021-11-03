@@ -15,7 +15,10 @@ endpoint/auth/me
  - RES
 status : 200
 {
-	userId: int, nickname: string, img: string, type: string
+	userId: int,
+        nickname: string,
+        img: string,
+        type: string
 }
 
 status : 403
@@ -23,7 +26,6 @@ status : 403
 	message : "권한이 없습니다"
 }
 ```
-
 </details>
 
 <details> 
@@ -40,8 +42,16 @@ endpoint/auth/:userId
  - RES
 status : 200
 {
-	profileData {userId: int, nickname: string, img: string},
-	userData {userId: int, nickname: string, img: string}
+	profileData {
+                      userId: int,
+                      nickname: string,
+                      img: string
+                     },
+	userData {
+                   userId: int,
+                   nickname: string,
+                   img: string
+                  }
 }
 
 status : 403
@@ -53,7 +63,136 @@ status : 400
 	message : "잘못된 요청입니다"
 }
 ```
-
 </details>
 
+<details> 
+<summary>회원가입 요청</summary>
 
+```javascript
+METHOD: POST
+endpoint/auth/
+
+ - REQ
+{
+	email: string,
+	nickname: string,
+	password: string,
+	type: string,
+	img: string
+}
+
+ - RES
+status : 201
+{
+	userId: int
+}
+
+status : 400
+{
+	message : "회원가입 실패"
+}
+```
+</details>
+
+<details> 
+<summary>소셜 회원가입 요청</summary>
+
+```javascript
+METHOD: POST
+endpoint/auth/social
+
+ - REQ
+{
+	type: string
+	id: int
+	nickname: string,
+}
+
+ - RES
+status : 201
+{
+	token,
+	userdata: {userId: int, nickname: string, img: string, type: string}
+}
+
+status : 400
+{
+	message : "회원가입 실패"
+}
+```
+</details>
+
+<details> 
+<summary>이메일 고유성 확인</summary>
+
+```javascript
+```
+</details>
+
+<details>
+<summary>닉네임 고유성 확인</summary>
+
+```javascript
+```
+</details>
+
+<details>
+<summary>비밀번호 검증</summary>
+
+```javascript
+```
+</details>
+
+<details>
+<summary>웹 로그인</summary>
+
+```javascript
+```
+</details>
+
+<details>
+<summary>카카오 로그인</summary>
+
+```javascript
+METHOD: GET
+endpoint/auth/kakao
+
+ - Headers 
+{
+	Authorization : token
+}
+
+ - RES
+status : 200
+{
+	token,
+	userdata: {nickname: string, img: string}
+}
+
+status : 400
+{
+	message: "잘못된 요청입니다"
+}
+```
+</details>
+
+<details>
+<summary>회원정보 수정</summary>
+
+```javascript
+```
+</details>
+
+<details>
+<summary>프로필 사진 수정</summary>
+
+```javascript
+```
+</details>
+
+<details>
+<summary>회원탈퇴</summary>
+
+```javascript
+```
+</details>
