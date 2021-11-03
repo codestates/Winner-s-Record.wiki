@@ -126,6 +126,24 @@ status : 400
 <summary>이메일 고유성 확인</summary>
 
 ```javascript
+METHOD: POST
+endpoint/auth/email
+
+ - REQ
+{
+	email: string
+}
+
+ - RES
+status : 200
+{
+	message : "사용 가능한 이메일입니다"
+}
+
+status : 409
+{
+	message: "이미 존재하는 이메일입니다"
+}
 ```
 </details>
 
@@ -133,6 +151,24 @@ status : 400
 <summary>닉네임 고유성 확인</summary>
 
 ```javascript
+METHOD: POST
+endpoint/auth/nickname
+
+ - REQ
+{
+	nickname: string
+}
+
+ - RES
+status : 200
+{
+	message : "사용 가능한 닉네임입니다"
+}
+
+status : 409
+{
+	message: "이미 존재하는 닉네임입니다"
+}
 ```
 </details>
 
@@ -140,6 +176,34 @@ status : 400
 <summary>비밀번호 검증</summary>
 
 ```javascript
+METHOD: POST
+endpoint/auth/password
+
+ - Headers 
+{
+	Authorization : token
+}
+
+ - REQ
+{
+	password: string
+}
+
+ - RES
+status : 200
+{
+	userId: int
+}
+
+- 토큰X or 비밀번호 불일치
+status : 403
+{
+	message: "권한이 없습니다"
+}
+status : 400
+{
+	message: "비밀번호가 일치하지 않습니다"
+}
 ```
 </details>
 
@@ -147,6 +211,26 @@ status : 400
 <summary>웹 로그인</summary>
 
 ```javascript
+METHOD: POST
+endpoint/auth/login
+
+ - REQ
+{
+	email: string,
+	password: string
+}
+
+ - RES
+status : 200
+{
+	token,
+	userdata: {userId: int, email: string, nickname: string, img: string}
+}
+
+status : 400
+{
+	message: "이메일이나 비밀번호가 틀립니다"
+}
 ```
 </details>
 
@@ -180,6 +264,31 @@ status : 400
 <summary>회원정보 수정</summary>
 
 ```javascript
+METHOD: PUT
+endpoint/auth/
+
+ - Headers 
+{
+	Authorization : token
+}
+
+ - REQ
+{
+	nickname: string or null,
+	password: string or null
+}
+
+ - RES
+status : 200
+{
+	token,
+	userdata: {email: string, nickname: string, img: string}
+}
+
+status : 400
+{
+	message: "회원정보 수정 실패"
+}
 ```
 </details>
 
@@ -187,6 +296,33 @@ status : 400
 <summary>프로필 사진 수정</summary>
 
 ```javascript
+endpoint/auth/img
+
+ - Headers 
+{
+	Authorization : token
+}
+
+ - REQ
+{
+	img: string
+}
+
+ - RES
+status : 200
+{
+	token,
+	userdata: {userId: int, email: string, nickname: string, img: string}
+}
+
+status : 400
+{
+	message: "회원정보 수정 실패"
+}
+status : 403
+{
+	message: "권한이 없습니다"
+}
 ```
 </details>
 
@@ -194,5 +330,20 @@ status : 400
 <summary>회원탈퇴</summary>
 
 ```javascript
+METHOD: DELETE
+endpoint/auth/
+
+ - Headers 
+{
+	Authorization : token
+}
+
+ - RES
+status : 204
+
+status : 403
+{
+	message: "권한이 없습니다"
+}
 ```
 </details>
