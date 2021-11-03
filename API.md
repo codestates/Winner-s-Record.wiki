@@ -676,9 +676,10 @@ status : 403
 </details>
 
 <br />
+
 # entry
 <details> 
-<summary>매치신청</summary>
+<summary>참가 신청</summary>
 
 ```javascript
 METHOD: POST
@@ -727,7 +728,7 @@ status : 404
 </details>
 
 <details> 
-<summary>매치확인</summary>
+<summary>참가자 확인</summary>
 
 ```javascript
 METHOD: GET
@@ -873,11 +874,315 @@ status : 404
 </details>
 
 <br />
+
 # match
 <details> 
-<summary>매치확인</summary>
+<summary>매치 결과 입력</summary>
 
 ```javascript
+METHOD: POST
+endpoint/match/:docId
 
+ - Headers 
+{
+	Authorization : token
+}
+
+ - REQ
+{
+	winner: nickname,
+	loser: nickname,
+}
+
+ - RES
+status : 201
+{
+	matchId: int,
+	winnerId: int,
+	loserId: int
+}
+
+status : 403
+{
+	message: "권한이 없습니다"
+}
+status : 404
+{
+	message: "해당사항을 찾을 수 없습니다"
+}
+```
+</details>
+
+<br />
+
+# tournament
+<details> 
+<summary>토너먼트 조회</summary>
+
+```javascript
+METHOD: GET
+endpoint/tournament/:docId
+
+ - Headers 
+{
+	Authorization : token
+}
+
+ - RES
+status : 200
+{ 
+data: [
+				{
+					matchId: int,
+					type: string, // tournamentR1, tournamentR2, tournamentR3
+					event: string,
+					winner: string, //진행중이라면 null
+					loser: string   //진행중이라면 null
+					docId: int,
+					player: string
+				}
+				...
+				hostId: int
+			]
+
+status : 404
+{
+	message: "해당사항을 찾을 수 없습니다"
+}
+```
+</details>
+
+<details> 
+<summary>토너먼트 결과 입력/수정</summary>
+
+```javascript
+METHOD: PUT
+endpoint/tournament/:docId
+
+ - Headers 
+{
+	Authorization : token // doc 호스트와 일치 검증
+}
+
+- REQ
+{
+	matchId: int
+	winner: string // 승자 닉네임 호스트가 입력
+	loser: string // 패자 닉네임 호스트가 입력
+}
+
+ - RES
+status : 200 //변경 후 전체 토너먼트 페이지 정보
+{ 
+data: [
+				{
+					matchId: int,
+					type: string, // tournamentR1, tournamentR2, tournamentR3
+					event: string,
+					winner: string,
+					loser: string
+					docId: int,
+					player: string
+				}
+				...
+				hostId: int
+			]
+
+status : 403
+{
+	message: "권한이 없습니다"
+}
+status : 404
+{
+	message: "해당사항을 찾을 수 없습니다"
+}
+```
+</details>
+
+<br />
+
+# record
+<details> 
+<summary>토너먼트 결과 확정 후 승패,승점 기록</summary>
+
+```javascript
+METHOD: POST
+endpoint/record/:docId
+
+ - Headers 
+{
+	Authorization : token
+}
+
+ - REQ
+{
+	event: string,
+	matchId: [int, int ...] //8강 4개, 4강 2개, 결승전 1개 하나라도 배열안에넣을것
+}
+
+//마지막 결승 전 후 결과 확정 (matchId로 하나만 보내는 경우) doc status 완료로변경됨
+
+ - RES
+status : 200
+data: [
+				{
+					id: int,
+					type: string, // tournamentR1, tournamentR2, tournamentR3
+					event: string,
+					winner: string,
+					loser: string,
+					player: string,
+					docId: int
+				}
+				...
+				hostId: int
+			]
+
+
+status : 403
+{
+	message: "권한이 없습니다"
+}
+status : 404 
+{
+	message: "해당사항을 찾을 수 없습니다"
+}
+```
+</details>
+
+<br />
+
+# like
+<details> 
+<summary>포스트 관심(좋아요) 등록</summary>
+
+```javascript
+METHOD: POST
+endpoint/like
+
+ - Headers 
+{
+	Authorization : token
+}
+ - REQ
+{
+	docId: int
+}
+
+ - RES
+status : 201
+{ 
+	likeId : int
+}
+
+status : 401
+{
+	message: "로그인이 필요한 기능입니다"
+}
+```
+</details>
+
+<details> 
+<summary>포스트 관심(좋아요) 삭제</summary>
+
+```javascript
+METHOD: DELETE
+endpoint/like
+
+ - Headers 
+{
+	Authorization : token
+}
+ - REQ
+{
+	docId: int
+}
+
+ - RES
+status : 204
+
+status : 401
+{
+	message: "로그인이 필요한 기능입니다"
+}
+status : 404
+{
+	message: "해당사항을 찾을 수 없습니다"
+}
+```
+</details>
+
+<details> 
+<summary>관심글 조회</summary>
+
+```javascript
+METHOD: GET
+endpoint/like/:id
+
+ - RES
+status : 200 
+{ 
+	data: [
+			{
+				id: int // docId
+				userId: int // 호스트 id
+				type: string,
+				status: string
+				event: string
+				title: string,
+				(price: int),
+				place: string,
+				createdAt: string,
+				updatedAt: string	,
+				status: string,
+				like: int,
+				img: [string, ...],
+			},
+			...
+	]
+}
+
+status : 404
+{
+	message: "해당사항을 찾을 수 없습니다"
+}
+```
+</details>
+
+<br />
+
+# rank
+<details> 
+<summary>랭킹조회 종목/닉네임</summary>
+
+```javascript
+METHOD: GET
+ endpoint/rank?event=종목이름&nickname=닉네임
+
+ - RES
+status : 200 // 20개, 닉네임검색 시 5개
+{
+	data : [
+					{
+						id: int,
+						event: string,
+						win: int,
+						lose: int,
+						point: int,
+						userId: int,
+						createdAt: string,
+						updatedAt
+						nickname: string,
+						img: string,
+						rank: int
+					}
+					...
+				 ]
+}
+
+status : 404
+{
+	message: "해당페이지를 찾을 수 없습니다"
+}
 ```
 </details>
