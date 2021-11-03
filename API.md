@@ -674,3 +674,210 @@ status : 403
 }
 ```
 </details>
+
+<br />
+# entry
+<details> 
+<summary>매치신청</summary>
+
+```javascript
+METHOD: POST
+endpoint/entry/:docId
+
+ - Headers 
+{
+	Authorization : token
+}
+
+ - RES
+status : 200 
+{
+	data : [
+					{
+						id: int, 
+						status: string // 호스트, 대기, 확정
+						docId : int,
+						userId: int,
+						createdAt: string,
+						updatedAt: string,
+						nickname: string,
+						img: string,
+						win: int,
+						lose: int,
+						point: int,
+						rank: int
+					}
+					...
+				 ] 
+}
+
+status : 400
+{
+	message: "이미 신청한 사용자입니다"
+}
+status : 403
+{
+	message: "권한이 없습니다"
+}
+status : 404
+{
+	message: "해당 사항을 찾을 수 없습니다"
+}
+```
+</details>
+
+<details> 
+<summary>매치확인</summary>
+
+```javascript
+METHOD: GET
+endpoint/entry/:docId
+
+ - Headers 
+{
+	Authorization : token
+}
+
+ - RES
+status : 200 
+{
+	doctype: string // match, tournament
+	docevent: string //badminton, tennis, squash, pingpong
+	data : [
+					{
+						id: int, 
+						status: string // 호스트, 대기, 확정
+						docId : int,
+						userId: int,
+						createdAt: string,
+						updatedAt: string,
+						nickname: string,
+						img: string,
+						win: int,
+						lose: int,
+						point: int,
+						rank: int
+					}
+					...
+				 ] 
+}
+
+status : 403
+{
+	message: "권한이 없습니다"
+}
+status : 404
+{
+	message: "해당 사항을 찾을 수 없습니다"
+}
+```
+</details>
+
+<details> 
+<summary>참가자 상태 변경</summary>
+
+```javascript
+METHOD: PUT
+endpoint/entry/:docId
+
+ - Headers 
+{
+	Authorization : token
+}
+
+ - REQ
+{
+	userId : int
+}
+
+ - RES
+status : 200 
+{
+	data : [
+					{
+						id: int, 
+						status: string // 호스트, 대기, 확정
+						docId : int,
+						userId: int,
+						createdAt: string,
+						updatedAt: string,
+						nickname: string,
+						img: string,
+						win: int,
+						lose: int,
+						point: int,
+						rank: int
+					}
+					...
+				 ] 
+}
+
+status : 403
+{
+	message: "권한이 없습니다"
+}
+status : 404
+{
+	message : "해당사항을 찾을 수 없습니다"
+}
+```
+</details>
+
+<details> 
+<summary>참가자 삭제</summary>
+
+```javascript
+METHOD: DELETE
+endpoint/entry/:docId
+
+ - Headers 
+{
+	Authorization : token
+}
+
+ - REQ
+{
+	userId : int
+}
+
+ - RES
+status : 200 
+{
+	data : [
+					{
+						id: int, 
+						status: string // 호스트, 대기, 확정
+						docId : int,
+						userId: int,
+						createdAt: string,
+						updatedAt: string,
+						nickname: string,
+						img: string,
+						win: int,
+						lose: int,
+						point: int,
+						rank: int
+					}
+					...
+				 ] 
+}
+status : 403
+{
+	message: "권한이 없습니다"
+}
+status : 404
+{
+	message : "해당사항을 찾을 수 없습니다"
+}
+```
+</details>
+
+<br />
+# match
+<details> 
+<summary>매치확인</summary>
+
+```javascript
+
+```
+</details>
