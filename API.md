@@ -51,7 +51,8 @@ status : 403
 status : 400
 {
 	message : "잘못된 요청입니다"
-}```
+}
+```
 
 </details>
 
