@@ -347,3 +347,330 @@ status : 403
 }
 ```
 </details>
+
+<br />
+
+# doc
+
+<details> 
+<summary>조건부 포스트 검색</summary>
+
+```javascript
+METHOD: GET
+endpoint/doc?type=(all/trade/match/tounarment)&event=(all/종목이름)&title=(all/글제목)
+endpoint/doc?type=(all/trade/match/tounarment)&event=(all/종목이름)&place=(all/장소이름)
+
+ - RES
+status : 200 
+{ 
+	data: [
+			{
+				id: int,
+				userId: int,
+				type: string,
+				status: string,
+				event: string,
+				title: string,
+				text: string,
+				(price: int),
+				place: string,
+				createdAt: date,
+				updatedAt: date,
+				like: int,
+				img: [string, ...]
+			}
+			...
+	]
+}
+
+status : 404
+{
+	message: "해당 포스트가 없습니다"
+}
+```
+</details>
+
+<details> 
+<summary>작성자로 검색</summary>
+
+```javascript
+METHOD: GET
+endpoint/doc?hostId=userId
+
+ - RES
+status : 200 
+{ 
+	data: [
+			{
+				id: int,
+				userId: int,
+				type: string,
+				status: string,
+				event: string,
+				title: string,
+				text: string,
+				(price: int),
+				place: string,
+				createdAt: date,
+				updatedAt: date,
+				like: int,
+				img: [string, ...]
+			}
+			...
+	]
+}
+status : 404
+{
+	message: "해당 포스트가 없습니다"
+}
+```
+</details>
+
+<details> 
+<summary>참가자로 검색</summary>
+
+```javascript
+METHOD: GET
+endpoint/doc?guestId=userId
+
+ - RES
+status : 200 
+{ 
+	data: [
+			{
+				id: int,
+				userId: int,
+				type: string,
+				status: string,
+				event: string,
+				title: string,
+				text: string,
+				(price: int),
+				place: string,
+				createdAt: date,
+				updatedAt: date,
+				like: int,
+				img: [string, ...]
+			}
+			...
+	]
+}
+
+status : 404
+{
+	message: "해당 포스트가 없습니다"
+}
+```
+</details>
+
+<details> 
+<summary>포스트 조회</summary>
+
+```javascript
+METHOD: GET
+endpoint/doc/:docId
+
+ - Headers 
+{
+	Authorization : token
+}
+
+ - RES
+
+[거래 포스트]
+status : 200 
+{ 
+	data: 
+			{
+				userData:{userId: int, nickname: string, img: string},
+				type: string,
+        status: string,
+				title: string,
+				event: string,
+			  place: string,
+				price: int,
+				text: string,
+			  img: [string, string, string]
+			  like: boolean
+			},
+}
+
+[매치&대회 포스트]
+--대기
+status : 200 
+{ 
+	data: 
+			{
+				userData:{userId: int, nickname: string, img: string},
+				type: string,
+        status: string,
+				title: string,
+				event: string,
+			  place: string,
+				text: string,
+			  img: [string, string, string]
+			  like: boolean
+			},
+}
+--진행/완료
+status : 200 
+{ 
+	data: 
+			{
+				userData:{userId: int, nickname: string, img: string},
+				docId: int
+				type: string,
+        status: string,
+				title: string,
+				event: string,
+			  place: string,
+				text: string,
+			  img: [string, string, string]
+			  like: boolean
+				player: [string, string ...]
+				board : [
+									{
+										id: int,
+										userId: int,
+										text: string,
+										img: string
+									},
+								 ... ]
+			},
+}
+
+status : 404
+{
+	message: "해당 포스트가 없습니다"
+}
+```
+</details>
+
+<details> 
+<summary>포스트 생성</summary>
+
+```javascript
+METHOD: POST
+endpoint/doc/
+
+ - Headers 
+{
+	Authorization : token
+}
+
+ - REQ
+{
+	type: string,
+	title: string,
+	event: string,
+  place: string,
+  price: int,
+	text: string,
+	img: : [string, string, string]
+}
+
+ - RES
+status : 201
+{ 
+	data: 
+				{
+				userData:{userId: int, nickname: string, img: string},
+				docId: int,
+				type: string,
+        status: string,
+				title: string,
+				event: string,
+			  place: string,
+				price: int
+				text: string,
+			  img: [string, string, string]
+			  like: false
+			},
+}
+
+status : 400
+{
+	message: "잘못된 접근입니다"
+}
+```
+</details>
+
+<details> 
+<summary>포스트 수정</summary>
+
+```javascript
+METHOD: PUT
+endpoint/doc/:docId
+
+ - Headers 
+{
+	Authorization : token
+}
+
+ - REQ
+{
+	type: string, //토너먼트,매치 인원확정버튼 시 필수
+	stauts: string,
+	title: string,
+	status : string, //토너먼트,매치 인원확정버튼 시 필수
+	event: string, //토너먼트,매치 인원확정버튼 시 필수
+  place: string,
+  price: int,
+	text: string,
+	img: : [string, string, string]
+}
+
+ - RES
+status : 200 
+{ 
+	data: 
+				{
+				userData:{userId: int, nickname: string, img: string},
+				docId: int,
+				type: string,
+        status: string,
+				title: string,
+				event: string,
+				price: int,
+			  place: string,
+				text: string,
+			  img: [string, string, string]
+			  like: boolean
+				//대기에서 진행으로 바뀌는 경우 아래 포함
+				player: [string, string ...]
+				board : [{id:int, userId: int, text: string}, {id:int, userId: int, text: string} ... ]
+			},
+}
+
+status : 403
+{
+	message: "권한이 없습니다"
+}
+status : 400
+{
+	message: "잘못된 접근입니다"
+}
+```
+</details>
+
+<details> 
+<summary>포스트 삭제</summary>
+
+```javascript
+METHOD: DELETE
+endpoint/doc/:docId
+
+ - Headers 
+{
+	Authorization : token
+}
+
+ - RES
+status : 204 
+
+status : 403
+{
+	message: "권한이 없습니다"
+}
+```
+</details>
