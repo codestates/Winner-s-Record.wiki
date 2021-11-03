@@ -2,10 +2,10 @@
 <br />
 <details>
 <summary>auth</summary>
-<details>
-<summary>회원정보조회</summary>
+- <details> 
+- <summary>회원정보조회</summary>
 
-</details>
+- </details>
 
 </details>
 
