@@ -20,10 +20,6 @@
 
 <br/>
 
-[![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png)](#installation)
-
-<br/>
-
 ## ➤ Team
 <table>
   <tbody>
@@ -116,11 +112,6 @@
     <tr>
   </tbody>
 </table>
-
-
-<br/>
-
-[![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png)](#installation)
 
 <br/>
 
