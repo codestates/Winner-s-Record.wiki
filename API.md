@@ -1,6 +1,6 @@
 [API](https://glen15.notion.site/Final-Project-API-99da21102a2f4099bdcc356298c14eb6)
 <br />
-# auth
+## Auth
 <details> 
 <summary>회원정보조회</summary>
 
@@ -350,7 +350,7 @@ status : 403
 
 <br />
 
-# doc
+## Doc
 
 <details> 
 <summary>조건부 포스트 검색</summary>
@@ -678,7 +678,7 @@ status : 403
 
 <br />
 
-# entry
+## Entry
 <details> 
 <summary>참가 신청</summary>
 
@@ -876,7 +876,7 @@ status : 404
 
 <br />
 
-# match
+## Match
 <details> 
 <summary>매치 결과 입력</summary>
 
@@ -978,7 +978,7 @@ status : 403
 
 <br />
 
-# tournament
+## Tournament
 <details> 
 <summary>토너먼트 조회</summary>
 
@@ -1064,7 +1064,7 @@ status : 404
 
 <br />
 
-# record
+## Record
 <details> 
 <summary>토너먼트 결과 확정 후 승패,승점 기록</summary>
 
@@ -1115,7 +1115,7 @@ status : 404
 
 <br />
 
-# like
+## Like
 <details> 
 <summary>포스트 관심(좋아요) 등록</summary>
 
@@ -1214,7 +1214,7 @@ status : 404
 
 <br />
 
-# rank
+## Rank
 <details> 
 <summary>랭킹조회 종목/닉네임</summary>
 
