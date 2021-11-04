@@ -528,6 +528,7 @@ status : 200
 			  img: [string, string, string]
 			  like: boolean
 				player: [string, string ...]
+                                // 토너먼트의 경우 board 데이터전송
 				board : [
 									{
 										id: int,
