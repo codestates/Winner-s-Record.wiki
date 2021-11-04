@@ -914,6 +914,68 @@ status : 404
 ```
 </details>
 
+<details> 
+<summary>상대전적 검색</summary>
+
+```javascript
+METHOD: GET
+endpoint/match/?nickname=nickname&event=event
+
+ - Headers 
+{
+	Authorization : token
+}
+
+ - RES
+status : 200
+{
+		win: int,
+		lose: int
+}
+
+status : 403
+{
+	message: "권한이 없습니다"
+}
+status : 404
+{
+	message: "해당사항을 찾을 수 없습니다"
+}
+```
+</details>
+
+<details> 
+<summary>최근대전기록</summary>
+
+```javascript
+METHOD: GET
+endpoint/match/me
+
+ - Headers 
+{
+	Authorization : token
+}
+
+ - RES
+status : 200
+{
+    myMatch: [
+        {
+            event: string,
+            winner: string,
+            loser: string,
+            date: string, // "Mon Nov 01 2021 16:15:09 GMT+0900 (대한민국 표준시)"
+        },
+				...
+    ]
+}
+status : 403
+{
+	message: "권한이 없습니다"
+}
+```
+</details>
+
 <br />
 
 # tournament
