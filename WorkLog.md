@@ -77,9 +77,46 @@
 
 ![](https://img.shields.io/badge/BACK-TEAM_LEADER-0769AD?style=for-the-badge)
 
-- **Stack**: 
+- **Stack**: Node.js, JavaScript, Express, MySQL, Sequelize, JWT, Socket IO, AWS (EC2,RDS)
 - **Contributions**
 
+  - ```BASIC```
+    - 깃허브 위키 / READ.ME 작성
+    - 데이터베이스 스키마 설계
+    - Rest API 설계
+    - Wireframe 설계
+
+  - ```SETTING```
+    - 서버 개발환경 구축
+    - 모델 구축
+    - socket 서버 구축
+
+  - ```Doc API```
+    - 메인 화면 게시글 전체 조회 
+    - type / event / title / place에 따른 게시글 검색 기능 
+    - 작성자 / 참가자 기준 게시글 검색 
+
+  - ```Entry API```
+    - 토너먼트 / 매치 참가 신청
+    - 참가자 목록 확인
+    - 참가자의 경기 확정 or 경기 대기 상태 조정
+    - 참가자 목록에서 유저 삭제 기능
+
+  - ```Like API```
+    - 게시글 '좋아요' 추가 / 삭제
+    - 유저가 '좋아요' 남긴 게시글 목록 확인
+
+  - ```Rank API```
+    - 종목별 상위 20명 / 닉네임 검색 랭킹 조회
+
+  - ```Room API```
+    - 채팅방 생성 / 삭제
+    - 채팅방 목록 전체 보기
+    - 실시간 채팅 기능 구현
+
+  - ```DEPLOY```
+    - RDS DB 인스턴스 생성 (MySQL)
+    - AWS를 이용한 서버 배포
 
 </details>
 
