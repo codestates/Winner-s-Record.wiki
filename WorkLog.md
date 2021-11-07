@@ -16,7 +16,7 @@
 
 ![](https://img.shields.io/badge/BACK-DEVELOPER-0769AD?style=for-the-badge)
 
-- **Stack**: Node.js, JavaScript, Express, MySQL, Sequelize, JWT, Socket IO, AWS (EC2,RDS)
+- **Stack**: Node.js, JavaScript, Express, MySQL, Sequelize, JWT, Socket IO, AWS (EC2,RDS,CodePiepline)
 - **Contributions**
 
   - ```BASIC```
@@ -78,7 +78,7 @@
 
 ![](https://img.shields.io/badge/BACK-TEAM_LEADER-0769AD?style=for-the-badge)
 
-- **Stack**: Node.js, JavaScript, Express, MySQL, Sequelize, JWT, Socket IO, AWS (EC2,RDS)
+- **Stack**: Node.js, JavaScript, Express, MySQL, Sequelize, JWT, Socket IO, AWS (EC2,RDS,CodePiepline)
 - **Contributions**
 
   - ```BASIC```
