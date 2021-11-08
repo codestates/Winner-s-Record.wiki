@@ -1249,3 +1249,218 @@ status : 404
 }
 ```
 </details>
+
+## Board
+<details> 
+<summary>토너먼트 포스트 내부 댓글 생성</summary>
+
+```javascript
+METHOD: POST
+endpoint/board
+
+ - Headers 
+{
+	Authorization : token
+}
+ - REQ
+{
+	docId: int
+	text: string
+}
+
+//docId로 entry 들어가서 token유저랑 일치여부 확인 할 것
+
+ - RES
+status : 201
+{
+	boardId
+}
+
+status : 400
+{
+	message: "잘못된 요청입니다"
+}
+
+status : 403
+{
+	message: "권한이 없습니다"
+}
+```
+</details>
+
+<details> 
+<summary>토너먼트 포스트 내부 댓글 삭제</summary>
+
+```javascript
+METHOD: DELETE
+endpoint/board/:boardId
+
+ - Headers 
+{
+	Authorization : token
+}
+
+ - RES
+status : 204
+
+status : 403
+{
+	message: "권한이 없습니다"
+}
+
+```
+</details>
+
+## Room
+<details> 
+<summary>채팅방 생성</summary>
+
+```javascript
+METHOD: POST
+endpoint/room
+
+- Headers
+{
+    Authorization: token (채팅하려고 버튼을 누른 유저의 토큰)
+}
+
+- REQ
+{    
+    docId: int (해당 글의 아이디)
+}
+
+- RES
+status: 201
+{    
+	id : int // room.id (채팅방 id),
+}
+
+status: 403
+{
+    message: "권한이 없습니다"
+}
+```
+</details>
+
+<details> 
+<summary>채팅방 삭제</summary>
+
+```javascript
+METHOD: DELETE
+endpoint/room/:roomId
+
+- Headers
+{
+    Authorization: token //(삭제 버튼을 누르는 유저의 토큰)
+}
+
+- RES
+status: 204
+
+status: 403
+{
+    message: "권한이 없습니다"
+}
+```
+</details>
+
+<details> 
+<summary>채팅방 목록 보기</summary>
+
+```javascript
+METHOD: GET
+endpoint/room
+
+- Headers
+{
+    Authorization: token (채팅방 목록을 보려는 유저의 토큰)
+}
+
+- RES
+status: 200
+{
+    data: [
+            {
+                id: int, //roomId
+								hostId: int,
+								guestId: int,
+								createdAt: string,
+								updatedAt: string,
+                nickname: string, //users.nickname (상대방 닉네임)
+                img: string, //users.img (상대방 이미지)
+                content: string, //chattings.content (마지막 채팅 내용)
+                date: string, //chattings.updatedAt (마지막 채팅 보낸 시간)
+            }
+            …
+        ]
+}
+                
+status: 403
+{ 
+    message: "권한이 없습니다"
+}
+```
+</details>
+
+<details> 
+<summary>실시간 채팅</summary>
+
+```javascript
+METHOD: POST
+endpoint/room/:roomId
+
+- Headers
+{
+    Authorization: token (채팅 들어간 사람의 토큰)
+}
+
+- REQ 
+{
+ docId: int or null
+}
+
+- RES
+status: 200
+{
+    data: [
+            {
+                id: int, //chatting.Id
+                userId: int, //Users.id (해당 채팅을 작성한 사람)
+								roomId: int,
+                content: string, //chatting.content (작성한 내용)
+								createdAt: string,
+                updatedAt: string //chatting.updatedAt (작성한 시간)
+            }
+            ...
+        ],
+
+		userData: {
+			     id: int, //상대방 userId
+			     nickname: string, //상대방 닉네임
+			     img: string //상대방 이미지
+							},
+
+		//docId null 아닌경우 아래 포함
+
+		docData: {
+			  id: int,
+			  userId: int,
+			  type: string,
+			  status: string,
+			  event: string,
+			  title: string,
+			  text: string,
+			  (price: int),
+			  place: string,
+			  createdAt: date,
+			  updatedAt: date,
+			  img: string, // 대표이미지 1개
+			}
+}
+
+status:403
+{
+    message: "권한이 없습니다"
+}
+```
+</details>
