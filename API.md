@@ -1250,6 +1250,8 @@ status : 404
 ```
 </details>
 
+<br />
+
 ## Board
 <details> 
 <summary>토너먼트 포스트 내부 댓글 생성</summary>
@@ -1310,6 +1312,8 @@ status : 403
 
 ```
 </details>
+
+<br />
 
 ## Room
 <details> 
