@@ -116,4 +116,4 @@
 <br/>
 
 ## ➤ Link
-서비스링크 넣기
+http://winner-s-record.click
