@@ -116,4 +116,4 @@
 <br/>
 
 ## ➤ Link
-http://winner-s-record.click
+https://winner-s-record.link/
