@@ -55,7 +55,7 @@
 
   - ```DEPLOY```
     - RDS DB 인스턴스 생성 (MySQL)
-    - AWS를 이용한 서버 배포
+    - EC2를 이용한 서버 배포
     - Pipeline으로 자동 배포
 
 
