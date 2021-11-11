@@ -78,7 +78,7 @@
 
 ![](https://img.shields.io/badge/BACK-TEAM_LEADER-0769AD?style=for-the-badge)
 
-- **Stack**: Node.js, JavaScript, Express, MySQL, Sequelize, JWT, AWS (EC2,S3,RDS,CodePiepline)
+- **Stack**: Node.js, JavaScript, Express, MySQL, Sequelize, JWT, bcrypt, AWS (EC2,S3,RDS,CodePiepline)
 - **Contributions**
 
   - ```BASIC```
