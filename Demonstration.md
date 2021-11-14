@@ -21,10 +21,15 @@
 <summary>매치</summary>
 
 - 매치 생성<br />
+![매치 생성](https://github.com/glen15/final-img/blob/master/wikiGIF/%EB%A7%A4%EC%B9%98/%EB%A7%A4%EC%B9%98%EA%B8%80%20%EC%83%9D%EC%84%B1%20%ED%86%B5%ED%95%A9.gif?raw=true)
+- 매치 수정<br />
+![매치 수정](https://github.com/glen15/final-img/blob/master/wikiGIF/%EB%A7%A4%EC%B9%98/%EA%B2%8C%EC%8B%9C%EA%B8%80%20%EC%88%98%EC%A0%95%ED%95%98%EA%B8%B0.gif?raw=true)
 - 매치 참가<br />
+![매치 참가](https://github.com/glen15/final-img/blob/master/wikiGIF/%EB%A7%A4%EC%B9%98/%EC%B0%B8%EA%B0%80%EC%8B%A0%EC%B2%AD%EC%B7%A8%EC%86%8C%EC%8B%A0%EC%B2%AD.gif?raw=true)
 - 매치 참가자 관리<br />
+![매치 참가자 관리](https://github.com/glen15/final-img/blob/master/wikiGIF/%EB%A7%A4%EC%B9%98/%EB%A7%A4%EC%B9%98%EC%9D%B8%EC%9B%90%ED%99%95%EC%A0%95.gif?raw=true)
 - 채팅<br />
-
+![실시간 채팅](https://github.com/glen15/final-img/blob/master/wikiGIF/%EC%B1%84%ED%8C%85/%EC%8B%A4%EC%8B%9C%EA%B0%84%EC%B1%84%ED%8C%85.gif?raw=true)
 </details>
 
 <details>
