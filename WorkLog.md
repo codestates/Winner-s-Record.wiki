@@ -5,8 +5,17 @@
 
  ![](https://img.shields.io/badge/FRONT-DEVELOPER-6DB33F?style=for-the-badge)
 
-- **Stack**: 
+- **Stack**: Javascript, React, React-Hooks, ReactRouter, Redux, Redux-toolkit, Axios, Sass, Socket IO
 - **Contributions**
+
+  - ```BASIC```
+    - Wireframe 설계
+
+  - ```SETTING```
+    - 클라이언트 개발환경 구축
+  - ```MAIN```
+  - ```MAIN```
+
 
 </details>
 
