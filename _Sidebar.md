@@ -12,5 +12,5 @@
 * ##### [Stack](https://github.com/codestates/Winner-s-Record/wiki/Stack)
 * ##### [DB schema](https://github.com/codestates/Winner-s-Record/wiki/DBschema)
 * ##### [Wireframe](https://github.com/codestates/Winner-s-Record/wiki/Wireframe)
-* ##### [Ui-design](https://github.com/codestates/Winner-s-Record/wiki/UI-design)
+* ##### [Demonstration](https://github.com/codestates/Winner-s-Record/wiki/Demonstration)
 * ##### [API](https://github.com/codestates/Winner-s-Record/wiki/API)
