@@ -91,11 +91,29 @@
 <details>
 <summary>마이페이지</summary>
 
-- 유저 정보 수정<br />
-- 종목별 랭킹/승/패/승점<br />
-- 작성글/관심글/진행중 목록<br />
-- 최근 전적<br />
-- 상대 전적 확인<br />
+- 닉네임 변경<br />
+![닉네임 변경](https://github.com/glen15/final-img/blob/master/wikiGIF/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80/%EB%8B%89%EB%84%A4%EC%9E%84%EB%B3%80%EA%B2%BD.gif?raw=true)
+<br />
+
+- 프로필사진 변경<br />
+![프로필사진 변경](https://github.com/glen15/final-img/blob/master/wikiGIF/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80/%ED%94%84%EB%A1%9C%ED%95%84%EC%82%AC%EC%A7%84%EB%B3%80%EA%B2%BD.gif?raw=true)
+<br />
+
+- 비밀번호 변경<br />
+![비밀번호 변경](https://github.com/glen15/final-img/blob/master/wikiGIF/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80/%EB%B9%84%EB%B0%80%EB%B2%88%ED%98%B8%EB%B3%80%EA%B2%BD.gif?raw=true)
+<br />
+
+- 회원탈퇴 <br />
+![회원탈퇴](https://github.com/glen15/final-img/blob/master/wikiGIF/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80/%ED%83%88%ED%87%B4%EB%AA%A8%EB%8B%AC%EB%B3%B4%EC%97%AC%EC%A3%BC%EA%B8%B0.gif?raw=true)
+<br />
+
+- 작성글/관심글/진행중 조회<br />
+![작성관심진행](https://github.com/glen15/final-img/blob/master/wikiGIF/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80/%EC%9E%91%EC%84%B1%EA%B8%80%EA%B4%80%EC%8B%AC%EA%B8%80%EC%A7%84%ED%96%89%EC%A4%91.gif?raw=true)
+<br />
+
+- 종목별 랭킹 / 대전기록 / 상대전적 조회<br />
+![랭킹 전적](https://github.com/glen15/final-img/blob/master/wikiGIF/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80/%EB%9E%AD%ED%82%B9%20%EB%8C%80%EC%A0%84%EA%B8%B0%EB%A1%9D%20%EC%83%81%EB%8C%80%EC%A0%84%EC%A0%81.gif?raw=true)
+<br />
 
 </details>
 
