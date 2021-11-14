@@ -10,6 +10,7 @@
 
   - ```BASIC```
     - Wireframe 설계
+    - Wiki 규칙 작성
 
   - ```SETTING```
     - 클라이언트 개발환경 구축
