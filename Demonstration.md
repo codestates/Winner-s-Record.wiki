@@ -70,15 +70,21 @@
 <summary>거래</summary>
 
 - 거래 생성<br />
+![거래생성](https://github.com/glen15/final-img/blob/master/wikiGIF/%EA%B1%B0%EB%9E%98/%EA%B1%B0%EB%9E%98%EA%B8%80%20%EC%9E%91%EC%84%B1%20%ED%86%B5%ED%95%A9.gif?raw=true)
+<br />
+
 - 채팅<br />
+![실시간 채팅](https://github.com/glen15/final-img/blob/master/wikiGIF/%EC%B1%84%ED%8C%85/%EC%8B%A4%EC%8B%9C%EA%B0%84%EC%B1%84%ED%8C%85.gif?raw=true)
+<br />
 
 </details>
 
 <details>
 <summary>랭킹</summary>
 
-- 종목별 상위랭킹<br />
-- 닉네임 검색<br />
+- 종목별 상위랭킹 / 닉네임 검색<br />
+![랭킹페이지](https://github.com/glen15/final-img/blob/master/wikiGIF/%EB%9E%AD%ED%82%B9/%EB%9E%AD%ED%82%B9.gif?raw=true)
+<br />
 
 </details>
 
