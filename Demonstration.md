@@ -1,4 +1,10 @@
 <details>
+<summary>랜딩페이지</summary>
+
+![랜딩](https://github.com/glen15/final-img/blob/master/wikiGIF/%EB%9E%9C%EB%94%A9/%E1%84%85%E1%85%A2%E1%86%AB%E1%84%83%E1%85%B5%E1%86%BC%E1%84%91%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%8C%E1%85%B5.gif?raw=true)
+</details>
+
+<details>
 <summary>회원가입 / 로그인</summary>
 
 - 웹 회원가입 / 로그인<br />
