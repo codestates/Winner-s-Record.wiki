@@ -110,7 +110,7 @@
 <br />
 
 - 회원탈퇴 <br />
-![회원탈퇴](https://github.com/glen15/final-img/blob/master/wikiGIF/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80/%ED%83%88%ED%87%B4%EB%AA%A8%EB%8B%AC%EB%B3%B4%EC%97%AC%EC%A3%BC%EA%B8%B0.gif?raw=true)
+![회원탈퇴](https://github.com/glen15/final-img/blob/master/wikiGIF/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80/%E1%84%92%E1%85%AC%E1%84%8B%E1%85%AF%E1%86%AB%E1%84%90%E1%85%A1%E1%86%AF%E1%84%90%E1%85%AC%20%E1%84%8E%E1%85%AC%E1%84%8C%E1%85%A9%E1%86%BC.gif?raw=true)
 <br />
 
 - 작성글/관심글/진행중 조회<br />
