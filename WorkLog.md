@@ -131,6 +131,22 @@
 
 - **Stack**: 
 - **Contributions**
+  - ```BASIC```
+    - Wireframe 설계
+    - Wiki 규칙 작성
+
+  - ```SETTING```
+    - 클라이언트 개발환경 구축
+
+  - ```COMMON```
+    - Redux, Redux-toolkit 을 이용한 전역 객체 기본 설정
+    - Sass 기본 설정
+    - 헤더, 푸터 구현 및 반응형 CSS 구현
+    - Top 버튼 구현
+    - 포스트 생성 버튼 구현
+    - 드롭다운 선택자 및 컨테이너 구현 및 스타일링
+    - 로딩 인디케이터 구현 및 적용
+    - 새로고침시 로그인 유지 로직 구현
 
 </details>
 
