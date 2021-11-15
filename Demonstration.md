@@ -8,7 +8,7 @@
 <summary>회원가입 / 로그인</summary>
 
 - 웹 회원가입 / 로그인<br />
-![회원가입 후 로그인](https://github.com/glen15/final-img/blob/master/wikiGIF/%E1%84%92%E1%85%AC%E1%84%8B%E1%85%AF%E1%86%AB%E1%84%80%E1%85%A1%E1%84%8B%E1%85%B5%E1%86%B8%20%E1%84%92%E1%85%AE%20%E1%84%85%E1%85%A9%E1%84%80%E1%85%B3%E1%84%8B%E1%85%B5%E1%86%AB.gif?raw=true)
+![회원가입 후 로그인](https://github.com/glen15/final-img/blob/master/wikiGIF/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85%20%EB%A1%9C%EA%B7%B8%EC%9D%B8/%E1%84%8B%E1%85%B0%E1%86%B8%20%E1%84%92%E1%85%AC%E1%84%8B%E1%85%AF%E1%86%AB%E1%84%80%E1%85%A1%E1%84%8B%E1%85%B5%E1%86%B8%20%E1%84%92%E1%85%AE%20%E1%84%85%E1%85%A9%E1%84%80%E1%85%B3%E1%84%8B%E1%85%B5%E1%86%AB%20%E1%84%83%E1%85%A1%E1%84%89%E1%85%B5.gif?raw=true)
 <br />
 
 - 소셜 로그인<br />
