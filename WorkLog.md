@@ -129,24 +129,29 @@
 
 ![](https://img.shields.io/badge/FRONT-DEVELOPER-6DB33F?style=for-the-badge)
 
-- **Stack**: 
+- **Stack**: Javascript, React, React-Hooks, ReactRouter, Redux, Redux-toolkit, Axios, Sass, React-aws-s3, uuid
 - **Contributions**
   - ```BASIC```
     - Wireframe 설계
     - Wiki 규칙 작성
+    - UI, UX
 
   - ```SETTING```
     - 클라이언트 개발환경 구축
+    - AWS S3 버킷 이미지 스토리지로 세팅
 
-  - ```COMMON```
-    - Redux, Redux-toolkit 을 이용한 전역 객체 기본 설정
-    - Sass 기본 설정
-    - 헤더, 푸터 구현 및 반응형 CSS 구현
-    - Top 버튼 구현
-    - 포스트 생성 버튼 구현
-    - 드롭다운 선택자 및 컨테이너 구현 및 스타일링
-    - 로딩 인디케이터 구현 및 적용
-    - 새로고침시 로그인 유지 로직 구현
+  - ```LOGIN```
+    - 로그인 페이지 구현
+    - 소셜 로그인 기능 구현 (카카오)
+    - 소셜 로그인 시 최초 1회애만 닉네임 설정하는 Redirect 페이지 구현
+    - 로그인하면 이전에 방문하던 페이지로 보내주는 기능 구현
+
+  - ```SIGNUP```
+    - 회원가입 시 유효성 검사 (양식)
+    - 회원가입 시 중복 여부 검사
+    - 각 상황에 맞는 에러 메시지 구현
+    - 가입 완료 모달 창 구현
+
 
 </details>
 
