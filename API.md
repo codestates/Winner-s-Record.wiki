@@ -949,12 +949,7 @@ status : 404
 
 ```javascript
 METHOD: GET
-endpoint/match/me
-
- - Headers 
-{
-	Authorization : token
-}
+endpoint/match/history?userId=userId
 
  - RES
 status : 200
