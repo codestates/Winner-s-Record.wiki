@@ -898,9 +898,12 @@ endpoint/match/:docId
  - RES
 status : 201
 {
-	matchId: int,
-	winnerId: int,
-	loserId: int
+    type: string,
+    event: string,
+    winner: int,
+    loser: int,
+    player: string,
+    docId: int
 }
 
 status : 403
