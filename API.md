@@ -482,14 +482,14 @@ status : 200
 { 
 	data: 
 			{
-				userData:{userId: int, nickname: string, img: string},
-				type: string,
-        status: string,
-				title: string,
-				event: string,
-			  place: string,
-				price: int,
-				text: string,
+			  userData:{userId: int, nickname: string, img: string},
+			  type: string,
+                          status: string,
+		          title: string,
+			  event: string,
+             		  place: string,
+		          price: int,
+		          text: string,
 			  img: [string, string, string]
 			  like: boolean
 			},
@@ -501,13 +501,13 @@ status : 200
 { 
 	data: 
 			{
-				userData:{userId: int, nickname: string, img: string},
-				type: string,
-        status: string,
-				title: string,
-				event: string,
+			  userData:{userId: int, nickname: string, img: string},
+			  type: string,
+                          status: string,
+			  title: string,
+		          event: string,
 			  place: string,
-				text: string,
+		          text: string,
 			  img: [string, string, string]
 			  like: boolean
 			},
@@ -517,26 +517,26 @@ status : 200
 { 
 	data: 
 			{
-				userData:{userId: int, nickname: string, img: string},
-				docId: int
-				type: string,
-        status: string,
-				title: string,
-				event: string,
+			  userData:{userId: int, nickname: string, img: string},
+			  docId: int
+			  type: string,
+                          status: string,
+			  title: string,
+			  event: string,
 			  place: string,
-				text: string,
+			  text: string,
 			  img: [string, string, string]
 			  like: boolean
-				player: [string, string ...]
-                                // 토너먼트의 경우 board 데이터전송
-				board : [
-									{
-										id: int,
-										userId: int,
-										text: string,
-										img: string
-									},
-								 ... ]
+			  player: [string, string ...]
+                          // 토너먼트의 경우 board 데이터전송
+		          board : [
+				   {
+				     id: int,
+				     userId: int,
+				     text: string,
+				     img: string
+			           },
+			         ... ]
 			},
 }
 
@@ -561,32 +561,32 @@ endpoint/doc/
 
  - REQ
 {
-	type: string,
-	title: string,
-	event: string,
+  type: string,
+  title: string,
+  event: string,
   place: string,
   price: int,
-	text: string,
-	img: : [string, string, string]
+  text: string,
+  img: : [string, string, string]
 }
 
  - RES
 status : 201
 { 
 	data: 
-				{
-				userData:{userId: int, nickname: string, img: string},
-				docId: int,
-				type: string,
-        status: string,
-				title: string,
-				event: string,
-			  place: string,
-				price: int
-				text: string,
-			  img: [string, string, string]
-			  like: false
-			},
+	      {
+	        userData:{userId: int, nickname: string, img: string},
+		docId: int,
+		type: string,
+                status: string,
+		title: string,
+	        event: string,
+	        place: string,
+		price: int
+		text: string,
+	        img: [string, string, string]
+	        like: false
+	     },
 }
 
 status : 400
@@ -615,8 +615,8 @@ endpoint/doc/:docId
 	title: string,
 	status : string, //토너먼트,매치 인원확정버튼 시 필수
 	event: string, //토너먼트,매치 인원확정버튼 시 필수
-  place: string,
-  price: int,
+        place: string,
+        price: int,
 	text: string,
 	img: : [string, string, string]
 }
@@ -625,22 +625,22 @@ endpoint/doc/:docId
 status : 200 
 { 
 	data: 
-				{
-				userData:{userId: int, nickname: string, img: string},
-				docId: int,
-				type: string,
-        status: string,
-				title: string,
-				event: string,
-				price: int,
-			  place: string,
-				text: string,
-			  img: [string, string, string]
-			  like: boolean
-				//대기에서 진행으로 바뀌는 경우 아래 포함
-				player: [string, string ...]
-				board : [{id:int, userId: int, text: string}, {id:int, userId: int, text: string} ... ]
-			},
+	      {
+		userData:{userId: int, nickname: string, img: string},
+		docId: int,
+		type: string,
+                status: string,
+		title: string,
+		event: string,
+		price: int,
+	        place: string,
+		text: string,
+		img: [string, string, string]
+	        like: boolean
+		//대기에서 진행으로 바뀌는 경우 아래 포함
+		player: [string, string ...]
+		board : [{id:int, userId: int, text: string}, {id:int, userId: int, text: string} ... ]
+	},
 }
 
 status : 403
