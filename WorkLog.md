@@ -78,7 +78,7 @@
 
 ![](https://img.shields.io/badge/BACK-DEVELOPER-0769AD?style=for-the-badge)
 
-- **Stack**: Node.js, JavaScript, Express, MySQL, Sequelize, JWT, Socket IO, AWS (EC2,RDS,CodePipeline)
+- **Stack**: Node.js, JavaScript, Express, MySQL, Sequelize, JWT, Socket IO, AWS (EC2,RDS,Route53, CodePipeline)
 - **Contributions**
 
   - ```BASIC```
@@ -118,6 +118,7 @@
   - ```DEPLOY```
     - RDS DB 인스턴스 생성 (MySQL)
     - EC2를 이용한 서버 배포
+    - Route53을 이용한 도메인 적용
     - Pipeline으로 자동 배포
 
 
@@ -185,7 +186,7 @@
 
 ![](https://img.shields.io/badge/BACK-TEAM_LEADER-0769AD?style=for-the-badge)
 
-- **Stack**: Node.js, JavaScript, Express, MySQL, Sequelize, JWT, bcrypt, AWS (EC2,S3,RDS,CodePiepline)
+- **Stack**: Node.js, JavaScript, Express, MySQL, Sequelize, JWT, bcrypt, AWS (EC2,S3,RDS,Route53,CodePiepline)
 - **Contributions**
 
   - ```BASIC```
